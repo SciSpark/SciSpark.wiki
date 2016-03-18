@@ -8,8 +8,6 @@ Add the bin directory of the created directory apache-maven-3.3.9 to the PATH en
 
 **Step 2: Install ND4J**
 
-Make sure that you have version 7 or above of Java installed. You can check with the command "java -version"
-
 Install IntelliJ (recommended), unless you want to use Netbeans or Eclipse.
 
 Clone ND4J from GitHub. Then, you should be able to open the directory in IntelliJ.
