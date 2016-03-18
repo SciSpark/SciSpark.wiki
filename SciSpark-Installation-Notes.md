@@ -7,3 +7,10 @@ First, ensure the JAVA_HOME environment variable is set and points to your JDK i
 Add the bin directory of the created directory apache-maven-3.3.9 to the PATH environment variable. I opened vim and directly added this to .bash_profile (more info found at http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/).
 
 **Step 2**: Install ND4J
+
+Make sure that you have version 7 or above of Java installed. You can check with the command "java -version"
+
+Install IntelliJ (recommended), unless you want to use Netbeans or Eclipse.
+
+Clone ND4J from GitHub
+
