@@ -1,10 +1,9 @@
-Note: This was done on a Mac.
+**Note**: This was done on a Mac.
 
-1. Install Apache Maven.
+**Step 1**: Install Apache Maven.
 
-a. First, ensure the JAVA_HOME environment variable is set and points to your JDK installation. Go to terminal and type in "echo $JAVA_HOME" which should return the following: /Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home
-b. Add the bin directory of the created directory apache-maven-3.3.9 to the PATH environment variable. I opened vim and directly added this to .bash_profile (more info found at http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/).
+First, ensure the JAVA_HOME environment variable is set and points to your JDK installation. Go to terminal and type in "echo $JAVA_HOME" which should return the following: /Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home
 
-2. Install ND4J
+Add the bin directory of the created directory apache-maven-3.3.9 to the PATH environment variable. I opened vim and directly added this to .bash_profile (more info found at http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/).
 
-a. 
+**Step 2**: Install ND4J
