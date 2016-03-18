@@ -8,8 +8,18 @@ Add the bin directory of the created directory apache-maven-3.3.9 to the PATH en
 
 **Step 2: Install ND4J**
 
-Clone ND4J from GitHub (git clone https://github.com/deeplearning4j/nd4j.git).
+Clone ND4J from GitHub:
+    git clone https://github.com/deeplearning4j/nd4j.git
 
-Compile ND4J with the following commands: "cd nd4j" & "mvn clean install -DskipTests -Dmaven.javadoc.skip=true"
+Compile ND4J with the following commands:
+    cd nd4j
+    mvn clean install -DskipTests -Dmaven.javadoc.skip=true
 
 Open the ND4J directory from IntelliJ/Eclipse/NetBeans.
+
+Add the following dependency to your pom.xml file
+    <dependency>
+        <groupId>org.nd4j</groupId>
+        <artifactId>nd4j-x86</artifactId>
+        <version>${nd4j.version}</version>
+    </dependency>
