@@ -19,7 +19,7 @@ Compile ND4J with the following commands:
 
 Open the ND4J directory from IntelliJ/Eclipse/NetBeans.
 
-Add the following dependency to your pom.xml file:
+Add (and compile) the following dependency to your pom.xml file:
 
     <dependency>
         <groupId>org.nd4j</groupId>
