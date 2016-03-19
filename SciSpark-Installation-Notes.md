@@ -17,8 +17,6 @@ Compile ND4J with the following commands:
     cd nd4j
     mvn clean install -DskipTests -Dmaven.javadoc.skip=true
 
-Open the ND4J directory from IntelliJ/Eclipse/NetBeans.
-
 Add (and compile) the following dependency to your pom.xml file:
 
     <dependency>
