@@ -30,6 +30,22 @@ Then, since nd4j.version is a variable that needs to be set, set it in propertie
 
 Note that you could select any version you wanted - the one above is just an example.
 
+Compile your pom.xml file.
+
+Finally, run the following test:
+
+    mvn test
+
+Or test backends individually:
+
+    mvn test -pl nd4j-XXXX
+
+1. nd4j-java
+1. nd4j-jblas
+1. nd4j-jcublas-parent/nd4j-jcublas-X.X
+1. nd4j-netlib-blas
+1. nd4j-x86
+
 **Step 4: Install ND4S**
 
 I chose to clone from GitHub with the following command:
