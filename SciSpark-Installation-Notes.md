@@ -16,18 +16,19 @@ Clone ND4J from GitHub:
 
     git clone https://github.com/deeplearning4j/nd4j.git
 
-Compile ND4J with the following commands:
-
-    cd nd4j
-    mvn clean install -DskipTests -Dmaven.javadoc.skip=true
-
-Add (and compile) the following dependency to your pom.xml file:
+Add the following dependency to your pom.xml file:
 
     <dependency>
         <groupId>org.nd4j</groupId>
         <artifactId>nd4j-x86</artifactId>
         <version>${nd4j.version}</version>
     </dependency>
+
+Then, since nd4j.version is a variable that needs to be set, set it in properties by adding this line of code:
+
+    <nd4j.version>0.4-rc3.8</nd4j.version>
+
+Note that you could select any version you wanted - the one above is just an example.
 
 **Step 4: Install ND4S**
 
