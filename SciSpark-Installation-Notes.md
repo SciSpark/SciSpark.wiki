@@ -28,3 +28,22 @@ Add (and compile) the following dependency to your pom.xml file:
         <artifactId>nd4j-x86</artifactId>
         <version>${nd4j.version}</version>
     </dependency>
+
+**Step 4: Install ND4S**
+
+I chose to clone from GitHub with the following command:
+
+    git clone https://github.com/deeplearning4j/nd4s.git
+
+Then, I compiled and referenced it:
+
+    cd nd4s
+    sbt +publish-local
+
+Finally, I tested that it worked with the following command and created some sample arrays to test that everything was working.
+
+    sbt test:console
+
+**Step 5: Install SBT**
+
+Download SBT from their website at http://www.scala-sbt.org/download.html and use Homebrew (which I used), Macports, or follow the manual installation instructions.
